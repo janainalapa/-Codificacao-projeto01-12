@@ -1,0 +1,191 @@
+
+/* =================================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f3f7f4;
+    color: #263b30;
+    min-height: 100vh;
+}
+
+/* =================================
+   CABEÇALHO
+================================= */
+
+header {
+    background: linear-gradient(135deg, #174d3a, #287653);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 15px;
+    color: #dcece2;
+}
+
+/* =================================
+   CONTEÚDO PRINCIPAL
+================================= */
+
+main {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* =================================
+   CARTÕES E SEÇÕES
+================================= */
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(31, 77, 55, 0.08);
+    border: 1px solid #e4ede7;
+}
+
+h2 {
+    color: #174d3a;
+    font-size: 21px;
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e5f1e9;
+}
+
+/* =================================
+   FORMULÁRIO
+================================= */
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #365745;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 1px solid #d5e3d9;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #fbfdfb;
+    color: #263b30;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #39866a;
+    box-shadow: 0 0 0 3px rgba(57, 134, 106, 0.12);
+}
+
+/* =================================
+   BOTÕES
+================================= */
+
+button {
+    background: linear-gradient(135deg, #287653, #174d3a);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+    margin-right: 6px;
+}
+
+button:hover {
+    background: #103b2b;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(23, 77, 58, 0.18);
+}
+
+/* =================================
+   LISTA DE PRODUTOS
+================================= */
+
+#listaProdutos {
+    list-style: none;
+    margin-top: 20px;
+}
+
+#listaProdutos li {
+    background-color: #f6faf7;
+    padding: 20px;
+    margin-bottom: 14px;
+    border-radius: 10px;
+    border: 1px solid #e1ece4;
+    line-height: 1.8;
+    transition: 0.3s;
+}
+
+#listaProdutos li:hover {
+    border-color: #8dbba0;
+    box-shadow: 0 3px 10px rgba(31, 77, 55, 0.07);
+}
+
+#listaProdutos strong {
+    color: #174d3a;
+    font-size: 17px;
+}
+
+/* =================================
+   ALERTAS DE ESTOQUE
+================================= */
+
+#alerta {
+    margin-top: 15px;
+    padding: 13px;
+    border-radius: 8px;
+    font-weight: 600;
+    background-color: #e5f1e9;
+    color: #287653;
+    font-size: 14px;
+}
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 600px) {
+
+    main {
+        padding: 12px;
+        margin: 20px auto;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    button {
+        margin-bottom: 8px;
+    }
+}
